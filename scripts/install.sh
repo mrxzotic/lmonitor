@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO_URL="${LMONITOR_REPO_URL:-https://github.com/mrxzotic/lmonitor.git}"
-REPO_REF="${LMONITOR_REF:-main}"
+REPO_REF="${LMONITOR_REF:-v0.2.0}"
 APP_NAME="lmonitor"
 APP_BUNDLE_ID="local.lmonitor"
 APP_DIR="${HOME}/Applications/${APP_NAME}.app"

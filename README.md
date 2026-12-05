@@ -56,7 +56,7 @@ curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/mrxzotic
 
 ```bash
 brew tap mrxzotic/lmonitor https://github.com/mrxzotic/lmonitor
-brew install --HEAD mrxzotic/lmonitor/lmonitor
+brew install mrxzotic/lmonitor/lmonitor
 brew services start lmonitor
 ```
 

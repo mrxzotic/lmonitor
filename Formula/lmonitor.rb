@@ -1,6 +1,8 @@
 class Lmonitor < Formula
   desc "Native macOS menu bar monitor for AI limits (Claude, Codex, Antigravity, DeepSeek) and VPN egress"
   homepage "https://github.com/mrxzotic/lmonitor"
+  url "https://github.com/mrxzotic/lmonitor/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "9b9ce0f24e4419a34e444e0f67330c20426a2b51f3be02afbb58b4419c51ac36"
   head "https://github.com/mrxzotic/lmonitor.git", branch: "main"
   license "MIT"
 
