@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcuserdata
+*.xcworkspace
+.DS_Store
+build/
+dist/
+tokens.env
